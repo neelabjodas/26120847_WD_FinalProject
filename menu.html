@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Sugar Crown — A Complete Cake Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="brand">
+        <h2>Sugar Crown</h2>
+        <span class="nav-subline">A Complete Cake Shop</span>
+    </div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- MENU -->
+<section class="menu-container">
+
+    <h2>Menu (100% Pure Veg)</h2>
+    <p class="menu-hint">Select quantities using <b>+ / −</b> to calculate your total bill automatically</p>
+
+    <div class="menu-grid">
+
+        <!-- PASTRIES -->
+        <div class="menu-card">
+            <h3>Pastries (Per Piece)</h3>
+            <ul>
+                <li><span>Pineapple</span> <div class="item-actions"><span class="price">₹60</span><div class="qty-box"><button type="button" onclick="updateQty('Pineapple Pastry', 60, -1)">−</button><span id="qty-Pineapple Pastry">0</span><button type="button" onclick="updateQty('Pineapple Pastry', 60, 1)">+</button></div></div></li>
+                <li><span>Butterscotch</span> <div class="item-actions"><span class="price">₹60</span><div class="qty-box"><button type="button" onclick="updateQty('Butterscotch Pastry', 60, -1)">−</button><span id="qty-Butterscotch Pastry">0</span><button type="button" onclick="updateQty('Butterscotch Pastry', 60, 1)">+</button></div></div></li>
+                <li><span>Chocochips</span> <div class="item-actions"><span class="price">₹60</span><div class="qty-box"><button type="button" onclick="updateQty('Chocochips Pastry', 60, -1)">−</button><span id="qty-Chocochips Pastry">0</span><button type="button" onclick="updateQty('Chocochips Pastry', 60, 1)">+</button></div></div></li>
+                <li><span>Black Forest</span> <div class="item-actions"><span class="price">₹60</span><div class="qty-box"><button type="button" onclick="updateQty('Black Forest Pastry', 60, -1)">−</button><span id="qty-Black Forest Pastry">0</span><button type="button" onclick="updateQty('Black Forest Pastry', 60, 1)">+</button></div></div></li>
+                <li><span>Dark Chocolate</span> <div class="item-actions"><span class="price">₹60</span><div class="qty-box"><button type="button" onclick="updateQty('Dark Chocolate Pastry', 60, -1)">−</button><span id="qty-Dark Chocolate Pastry">0</span><button type="button" onclick="updateQty('Dark Chocolate Pastry', 60, 1)">+</button></div></div></li>
+                <li><span>Mix Fruit</span> <div class="item-actions"><span class="price">₹80</span><div class="qty-box"><button type="button" onclick="updateQty('Mix Fruit Pastry', 80, -1)">−</button><span id="qty-Mix Fruit Pastry">0</span><button type="button" onclick="updateQty('Mix Fruit Pastry', 80, 1)">+</button></div></div></li>
+                <li><span>Red Velvet</span> <div class="item-actions"><span class="price">₹80</span><div class="qty-box"><button type="button" onclick="updateQty('Red Velvet Pastry', 80, -1)">−</button><span id="qty-Red Velvet Pastry">0</span><button type="button" onclick="updateQty('Red Velvet Pastry', 80, 1)">+</button></div></div></li>
+                <li><span>Ras Malai</span> <div class="item-actions"><span class="price">₹80</span><div class="qty-box"><button type="button" onclick="updateQty('Ras Malai Pastry', 80, -1)">−</button><span id="qty-Ras Malai Pastry">0</span><button type="button" onclick="updateQty('Ras Malai Pastry', 80, 1)">+</button></div></div></li>
+                <li><span>Fruit Overload</span> <div class="item-actions"><span class="price">₹80</span><div class="qty-box"><button type="button" onclick="updateQty('Fruit Overload Pastry', 80, -1)">−</button><span id="qty-Fruit Overload Pastry">0</span><button type="button" onclick="updateQty('Fruit Overload Pastry', 80, 1)">+</button></div></div></li>
+            </ul>
+        </div>
+
+        <!-- CAKES -->
+        <div class="menu-card">
+            <h3>Cakes (1 Pound)</h3>
+            <ul>
+                <li><span>Pineapple</span> <div class="item-actions"><span class="price">₹250</span><div class="qty-box"><button type="button" onclick="updateQty('Pineapple Cake (1 lb)', 250, -1)">−</button><span id="qty-Pineapple Cake (1 lb)">0</span><button type="button" onclick="updateQty('Pineapple Cake (1 lb)', 250, 1)">+</button></div></div></li>
+                <li><span>Butterscotch</span> <div class="item-actions"><span class="price">₹250</span><div class="qty-box"><button type="button" onclick="updateQty('Butterscotch Cake (1 lb)', 250, -1)">−</button><span id="qty-Butterscotch Cake (1 lb)">0</span><button type="button" onclick="updateQty('Butterscotch Cake (1 lb)', 250, 1)">+</button></div></div></li>
+                <li><span>White Forest</span> <div class="item-actions"><span class="price">₹270</span><div class="qty-box"><button type="button" onclick="updateQty('White Forest Cake (1 lb)', 270, -1)">−</button><span id="qty-White Forest Cake (1 lb)">0</span><button type="button" onclick="updateQty('White Forest Cake (1 lb)', 270, 1)">+</button></div></div></li>
+                <li><span>Black Forest</span> <div class="item-actions"><span class="price">₹270</span><div class="qty-box"><button type="button" onclick="updateQty('Black Forest Cake (1 lb)', 270, -1)">−</button><span id="qty-Black Forest Cake (1 lb)">0</span><button type="button" onclick="updateQty('Black Forest Cake (1 lb)', 270, 1)">+</button></div></div></li>
+                <li><span>Mix Fruit</span> <div class="item-actions"><span class="price">₹280</span><div class="qty-box"><button type="button" onclick="updateQty('Mix Fruit Cake (1 lb)', 280, -1)">−</button><span id="qty-Mix Fruit Cake (1 lb)">0</span><button type="button" onclick="updateQty('Mix Fruit Cake (1 lb)', 280, 1)">+</button></div></div></li>
+                <li><span>Tutti Fruity</span> <div class="item-actions"><span class="price">₹290</span><div class="qty-box"><button type="button" onclick="updateQty('Tutti Fruity Cake (1 lb)', 290, -1)">−</button><span id="qty-Tutti Fruity Cake (1 lb)">0</span><button type="button" onclick="updateQty('Tutti Fruity Cake (1 lb)', 290, 1)">+</button></div></div></li>
+                <li><span>Blueberry</span> <div class="item-actions"><span class="price">₹290</span><div class="qty-box"><button type="button" onclick="updateQty('Blueberry Cake (1 lb)', 290, -1)">−</button><span id="qty-Blueberry Cake (1 lb)">0</span><button type="button" onclick="updateQty('Blueberry Cake (1 lb)', 290, 1)">+</button></div></div></li>
+                <li><span>Chocochips</span> <div class="item-actions"><span class="price">₹290</span><div class="qty-box"><button type="button" onclick="updateQty('Chocochips Cake (1 lb)', 290, -1)">−</button><span id="qty-Chocochips Cake (1 lb)">0</span><button type="button" onclick="updateQty('Chocochips Cake (1 lb)', 290, 1)">+</button></div></div></li>
+                <li><span>Chocolate</span> <div class="item-actions"><span class="price">₹310</span><div class="qty-box"><button type="button" onclick="updateQty('Chocolate Cake (1 lb)', 310, -1)">−</button><span id="qty-Chocolate Cake (1 lb)">0</span><button type="button" onclick="updateQty('Chocolate Cake (1 lb)', 310, 1)">+</button></div></div></li>
+                <li><span>Rasmalai</span> <div class="item-actions"><span class="price">₹350</span><div class="qty-box"><button type="button" onclick="updateQty('Rasmalai Cake (1 lb)', 350, -1)">−</button><span id="qty-Rasmalai Cake (1 lb)">0</span><button type="button" onclick="updateQty('Rasmalai Cake (1 lb)', 350, 1)">+</button></div></div></li>
+                <li><span>Red Velvet</span> <div class="item-actions"><span class="price">₹350</span><div class="qty-box"><button type="button" onclick="updateQty('Red Velvet Cake (1 lb)', 350, -1)">−</button><span id="qty-Red Velvet Cake (1 lb)">0</span><button type="button" onclick="updateQty('Red Velvet Cake (1 lb)', 350, 1)">+</button></div></div></li>
+            </ul>
+        </div>
+
+        <!-- SWEETS -->
+        <div class="menu-card">
+            <h3>Sweets</h3>
+            <ul>
+                <li><span>Coconut Laddoo (250g)</span> <div class="item-actions"><span class="price">₹100</span><div class="qty-box"><button type="button" onclick="updateQty('Coconut Laddoo (250g)', 100, -1)">−</button><span id="qty-Coconut Laddoo (250g)">0</span><button type="button" onclick="updateQty('Coconut Laddoo (250g)', 100, 1)">+</button></div></div></li>
+                <li><span>Aata Gond Laddoo (250g)</span> <div class="item-actions"><span class="price">₹115</span><div class="qty-box"><button type="button" onclick="updateQty('Aata Gond Laddoo (250g)', 115, -1)">−</button><span id="qty-Aata Gond Laddoo (250g)">0</span><button type="button" onclick="updateQty('Aata Gond Laddoo (250g)', 115, 1)">+</button></div></div></li>
+                <li><span>Motichoor Laddoo (250g)</span> <div class="item-actions"><span class="price">₹120</span><div class="qty-box"><button type="button" onclick="updateQty('Motichoor Laddoo (250g)', 120, -1)">−</button><span id="qty-Motichoor Laddoo (250g)">0</span><button type="button" onclick="updateQty('Motichoor Laddoo (250g)', 120, 1)">+</button></div></div></li>
+                <li><span>Besan Laddoo (250g)</span> <div class="item-actions"><span class="price">₹120</span><div class="qty-box"><button type="button" onclick="updateQty('Besan Laddoo (250g)', 120, -1)">−</button><span id="qty-Besan Laddoo (250g)">0</span><button type="button" onclick="updateQty('Besan Laddoo (250g)', 120, 1)">+</button></div></div></li>
+                <li><span>Kaju Katli (250g)</span> <div class="item-actions"><span class="price">₹220</span><div class="qty-box"><button type="button" onclick="updateQty('Kaju Katli (250g)', 220, -1)">−</button><span id="qty-Kaju Katli (250g)">0</span><button type="button" onclick="updateQty('Kaju Katli (250g)', 220, 1)">+</button></div></div></li>
+                <li><span>Dry Fruit Laddoo (250g)</span> <div class="item-actions"><span class="price">₹300</span><div class="qty-box"><button type="button" onclick="updateQty('Dry Fruit Laddoo (250g)', 300, -1)">−</button><span id="qty-Dry Fruit Laddoo (250g)">0</span><button type="button" onclick="updateQty('Dry Fruit Laddoo (250g)', 300, 1)">+</button></div></div></li>
+                <li><span>Rasgulla (2 Pcs)</span> <div class="item-actions"><span class="price">₹40</span><div class="qty-box"><button type="button" onclick="updateQty('Rasgulla (2 Pcs)', 40, -1)">−</button><span id="qty-Rasgulla (2 Pcs)">0</span><button type="button" onclick="updateQty('Rasgulla (2 Pcs)', 40, 1)">+</button></div></div></li>
+                <li><span>Gulab Jamun (2 Pcs)</span> <div class="item-actions"><span class="price">₹45</span><div class="qty-box"><button type="button" onclick="updateQty('Gulab Jamun (2 Pcs)', 45, -1)">−</button><span id="qty-Gulab Jamun (2 Pcs)">0</span><button type="button" onclick="updateQty('Gulab Jamun (2 Pcs)', 45, 1)">+</button></div></div></li>
+            </ul>
+        </div>
+
+        <!-- SHAKES -->
+        <div class="menu-card">
+            <h3>Shakes</h3>
+            <ul>
+                <li><span>Cold Coffee</span> <div class="item-actions"><span class="price">₹75</span><div class="qty-box"><button type="button" onclick="updateQty('Cold Coffee', 75, -1)">−</button><span id="qty-Cold Coffee">0</span><button type="button" onclick="updateQty('Cold Coffee', 75, 1)">+</button></div></div></li>
+                <li><span>Chocolate Shake</span> <div class="item-actions"><span class="price">₹80</span><div class="qty-box"><button type="button" onclick="updateQty('Chocolate Shake', 80, -1)">−</button><span id="qty-Chocolate Shake">0</span><button type="button" onclick="updateQty('Chocolate Shake', 80, 1)">+</button></div></div></li>
+                <li><span>Butterscotch Shake</span> <div class="item-actions"><span class="price">₹80</span><div class="qty-box"><button type="button" onclick="updateQty('Butterscotch Shake', 80, -1)">−</button><span id="qty-Butterscotch Shake">0</span><button type="button" onclick="updateQty('Butterscotch Shake', 80, 1)">+</button></div></div></li>
+                <li><span>Strawberry Shake</span> <div class="item-actions"><span class="price">₹80</span><div class="qty-box"><button type="button" onclick="updateQty('Strawberry Shake', 80, -1)">−</button><span id="qty-Strawberry Shake">0</span><button type="button" onclick="updateQty('Strawberry Shake', 80, 1)">+</button></div></div></li>
+                <li><span>Oreo Shake</span> <div class="item-actions"><span class="price">₹85</span><div class="qty-box"><button type="button" onclick="updateQty('Oreo Shake', 85, -1)">−</button><span id="qty-Oreo Shake">0</span><button type="button" onclick="updateQty('Oreo Shake', 85, 1)">+</button></div></div></li>
+                <li><span>KitKat Shake</span> <div class="item-actions"><span class="price">₹90</span><div class="qty-box"><button type="button" onclick="updateQty('KitKat Shake', 90, -1)">−</button><span id="qty-KitKat Shake">0</span><button type="button" onclick="updateQty('KitKat Shake', 90, 1)">+</button></div></div></li>
+                <li><span>Brownie Shake</span> <div class="item-actions"><span class="price">₹95</span><div class="qty-box"><button type="button" onclick="updateQty('Brownie Shake', 95, -1)">−</button><span id="qty-Brownie Shake">0</span><button type="button" onclick="updateQty('Brownie Shake', 95, 1)">+</button></div></div></li>
+            </ul>
+        </div>
+
+        <!-- DRINKS & COOLERS -->
+        <div class="menu-card">
+            <h3>Drinks &amp; Coolers</h3>
+            <ul>
+                <li><span>Fresh Lime Soda</span> <div class="item-actions"><span class="price">₹35</span><div class="qty-box"><button type="button" onclick="updateQty('Fresh Lime Soda', 35, -1)">−</button><span id="qty-Fresh Lime Soda">0</span><button type="button" onclick="updateQty('Fresh Lime Soda', 35, 1)">+</button></div></div></li>
+                <li><span>Mint Mojito</span> <div class="item-actions"><span class="price">₹50</span><div class="qty-box"><button type="button" onclick="updateQty('Mint Mojito', 50, -1)">−</button><span id="qty-Mint Mojito">0</span><button type="button" onclick="updateQty('Mint Mojito', 50, 1)">+</button></div></div></li>
+                <li><span>Blue Lagoon</span> <div class="item-actions"><span class="price">₹55</span><div class="qty-box"><button type="button" onclick="updateQty('Blue Lagoon', 55, -1)">−</button><span id="qty-Blue Lagoon">0</span><button type="button" onclick="updateQty('Blue Lagoon', 55, 1)">+</button></div></div></li>
+                <li><span>Green Apple Cooler</span> <div class="item-actions"><span class="price">₹55</span><div class="qty-box"><button type="button" onclick="updateQty('Green Apple Cooler', 55, -1)">−</button><span id="qty-Green Apple Cooler">0</span><button type="button" onclick="updateQty('Green Apple Cooler', 55, 1)">+</button></div></div></li>
+                <li><span>Strawberry Cooler</span> <div class="item-actions"><span class="price">₹55</span><div class="qty-box"><button type="button" onclick="updateQty('Strawberry Cooler', 55, -1)">−</button><span id="qty-Strawberry Cooler">0</span><button type="button" onclick="updateQty('Strawberry Cooler', 55, 1)">+</button></div></div></li>
+                <li><span>Peach Iced Tea</span> <div class="item-actions"><span class="price">₹60</span><div class="qty-box"><button type="button" onclick="updateQty('Peach Iced Tea', 60, -1)">−</button><span id="qty-Peach Iced Tea">0</span><button type="button" onclick="updateQty('Peach Iced Tea', 60, 1)">+</button></div></div></li>
+                <li><span>Lemon Iced Tea</span> <div class="item-actions"><span class="price">₹60</span><div class="qty-box"><button type="button" onclick="updateQty('Lemon Iced Tea', 60, -1)">−</button><span id="qty-Lemon Iced Tea">0</span><button type="button" onclick="updateQty('Lemon Iced Tea', 60, 1)">+</button></div></div></li>
+                <li><span>Hot Chocolate</span> <div class="item-actions"><span class="price">₹65</span><div class="qty-box"><button type="button" onclick="updateQty('Hot Chocolate', 65, -1)">−</button><span id="qty-Hot Chocolate">0</span><button type="button" onclick="updateQty('Hot Chocolate', 65, 1)">+</button></div></div></li>
+            </ul>
+        </div>
+
+        <!-- VEG SNACKS & TREATS -->
+        <div class="menu-card">
+            <h3>Veg Snacks &amp; Treats</h3>
+            <ul>
+                <li><span>Veg Puff / Patties</span> <div class="item-actions"><span class="price">₹25</span><div class="qty-box"><button type="button" onclick="updateQty('Veg Puff / Patties', 25, -1)">−</button><span id="qty-Veg Puff / Patties">0</span><button type="button" onclick="updateQty('Veg Puff / Patties', 25, 1)">+</button></div></div></li>
+                <li><span>Paneer Puff</span> <div class="item-actions"><span class="price">₹35</span><div class="qty-box"><button type="button" onclick="updateQty('Paneer Puff', 35, -1)">−</button><span id="qty-Paneer Puff">0</span><button type="button" onclick="updateQty('Paneer Puff', 35, 1)">+</button></div></div></li>
+                <li><span>Choco Lava Cake</span> <div class="item-actions"><span class="price">₹60</span><div class="qty-box"><button type="button" onclick="updateQty('Choco Lava Cake', 60, -1)">−</button><span id="qty-Choco Lava Cake">0</span><button type="button" onclick="updateQty('Choco Lava Cake', 60, 1)">+</button></div></div></li>
+                <li><span>Fudge Brownie</span> <div class="item-actions"><span class="price">₹65</span><div class="qty-box"><button type="button" onclick="updateQty('Fudge Brownie', 65, -1)">−</button><span id="qty-Fudge Brownie">0</span><button type="button" onclick="updateQty('Fudge Brownie', 65, 1)">+</button></div></div></li>
+                <li><span>Veg Cheese Sandwich</span> <div class="item-actions"><span class="price">₹65</span><div class="qty-box"><button type="button" onclick="updateQty('Veg Cheese Sandwich', 65, -1)">−</button><span id="qty-Veg Cheese Sandwich">0</span><button type="button" onclick="updateQty('Veg Cheese Sandwich', 65, 1)">+</button></div></div></li>
+                <li><span>Paneer Tikka Sandwich</span> <div class="item-actions"><span class="price">₹80</span><div class="qty-box"><button type="button" onclick="updateQty('Paneer Tikka Sandwich', 80, -1)">−</button><span id="qty-Paneer Tikka Sandwich">0</span><button type="button" onclick="updateQty('Paneer Tikka Sandwich', 80, 1)">+</button></div></div></li>
+                <li><span>Crispy Veg Burger</span> <div class="item-actions"><span class="price">₹75</span><div class="qty-box"><button type="button" onclick="updateQty('Crispy Veg Burger', 75, -1)">−</button><span id="qty-Crispy Veg Burger">0</span><button type="button" onclick="updateQty('Crispy Veg Burger', 75, 1)">+</button></div></div></li>
+                <li><span>Margherita Pizza (7")</span> <div class="item-actions"><span class="price">₹120</span><div class="qty-box"><button type="button" onclick="updateQty('Margherita Pizza (7)', 120, -1)">−</button><span id="qty-Margherita Pizza (7)">0</span><button type="button" onclick="updateQty('Margherita Pizza (7)', 120, 1)">+</button></div></div></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- LIVE ORDER & BILL CALCULATOR -->
+    <div class="order-summary-card" id="order-summary">
+        <h3>Your Order Summary</h3>
+        <div id="order-items-list" class="order-items-list">
+            <p class="empty-cart-msg">No items added yet. Click <b>+</b> next to any item above to start your order.</p>
+        </div>
+        <div class="order-total-row">
+            <span>Total Items: <strong id="total-items">0</strong></span>
+            <span>Grand Total: <strong id="grand-total">₹0</strong></span>
+        </div>
+        <div class="order-buttons">
+            <button type="button" class="clear-btn" onclick="clearOrder()">Clear Order</button>
+            <button type="button" class="order-email-btn" onclick="sendOrderEmail()">Order via Email</button>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    <p>© Sugar Crown — A Complete Cake Shop, NTPC Gate, SADA Colony, Jamnipali, Korba</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

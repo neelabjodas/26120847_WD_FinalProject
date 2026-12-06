@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Sugar Crown — A Complete Cake Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="brand">
+        <h2>Sugar Crown</h2>
+        <span class="nav-subline">A Complete Cake Shop</span>
+    </div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- CONTACT -->
+<section class="contact-container">
+
+    <h2>Contact Us &amp; Custom Cake Orders</h2>
+
+    <div class="contact-card">
+
+        <form onsubmit="return validateForm(event)">
+            <input type="text" placeholder="Your Name" id="name">
+            <input type="email" placeholder="Your Email" id="email">
+            <textarea placeholder="Your Message or Custom Cake Order Details" id="message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+    </div>
+
+    <div class="contact-info">
+        <p>📍 NTPC Gate, Sada Colony, Jamnipali, Korba</p>
+        <p>🕒 Open: 9:00 AM – 10:30 PM (All Days)</p>
+        <p>📞 +91 98271 93820</p>
+        <p>✉️ <a href="mailto:neelabjodas24@gmail.com">neelabjodas24@gmail.com</a></p>
+        <a href="tel:+919827193820" class="call-btn">Call Now</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© Sugar Crown — A Complete Cake Shop, NTPC Gate, Sada Colony, Jamnipali, Korba</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

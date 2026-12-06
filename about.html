@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Sugar Crown — A Complete Cake Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="brand">
+        <h2>Sugar Crown</h2>
+        <span class="nav-subline">A Complete Cake Shop</span>
+    </div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- ABOUT -->
+<section class="about-section">
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+            Sugar Crown is a 100% vegetarian complete cake shop and bakery café located at 
+            NTPC Gate, Sada Colony, Jamnipali, Korba. We specialize in fresh designer cakes, 
+            pastries, traditional Indian sweets, veg snacks, and refreshing beverages.
+        </p>
+        <br>
+        <p class="tagline"><b>Crowning every celebration with sweetness 👑🎂!!!</b></p>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+    <div class="card">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <div class="img-box" onclick="openLightbox('images/SC2.jpg', 'Storefront View')">
+                <img src="images/SC2.jpg" alt="Sugar Crown Storefront">
+                <span>Storefront View</span>
+            </div>
+            <div class="img-box" onclick="openLightbox('images/SCCAKES.jpg', 'Fresh Designer Cakes')">
+                <img src="images/SCCAKES.jpg" alt="Fresh Designer Cakes">
+                <span>Fresh Designer Cakes</span>
+            </div>
+            <div class="img-box" onclick="openLightbox('images/SCSWEETS.jpg', 'Traditional Sweets Counter')">
+                <img src="images/SCSWEETS.jpg" alt="Traditional Sweets Counter">
+                <span>Traditional Sweets Counter</span>
+            </div>
+            <div class="img-box" onclick="openLightbox('images/INDOOR.jpg', 'Cozy Indoor Ambience')">
+                <img src="images/INDOOR.jpg" alt="Cozy Indoor Ambience">
+                <span>Cozy Indoor Ambience</span>
+            </div>
+            <div class="img-box" onclick="openLightbox('images/INSIDE.jpg', 'Inside View')">
+                <img src="images/INSIDE.jpg" alt="Inside View">
+                <span>Inside View</span>
+            </div>
+            <div class="img-box" onclick="openLightbox('images/SCMENU.jpg', 'Menu Highlights')">
+                <img src="images/SCMENU.jpg" alt="Menu Highlights">
+                <span>Menu Highlights</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- IMAGE LIGHTBOX MODAL -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <span class="lightbox-close" onclick="closeLightbox(event)">&times;</span>
+    <img id="lightbox-img" src="" alt="Enlarged View">
+    <p id="lightbox-caption"></p>
+</div>
+
+<footer>
+    <p>© Sugar Crown — A Complete Cake Shop, NTPC Gate, Sada Colony, Jamnipali, Korba</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
